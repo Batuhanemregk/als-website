@@ -1,0 +1,97 @@
+[
+  {
+    "slug": "mimarlik-hizmetlerimiz",
+    "title": {
+      "en": "Architecture Services",
+      "tr": "Mimarlık Hizmetlerimiz"
+    },
+    "description": {
+      "en": "We rebuild the future in architecture and engineering. We transform your living spaces while preserving their essence, adapting them to modern world requirements. Whether residential or commercial projects, we take durability and sustainability as our core principles in renovation processes, not just aesthetics.",
+      "tr": "Mimarlık ve Mühendislikte Geleceği Yeniden İnşa Ediyoruz. Yaşam alanlarınızın ruhunu koruyarak, onları modern dünyanın gereksinimlerine göre dönüştürüyoruz. İster konut ister ticari projeler olsun, renovasyon süreçlerimizde sadece estetiği değil; dayanıklılık ve sürdürülebilirliği temel prensibimiz olarak kabul ediyoruz."
+    },
+    "icon": "Building2",
+    "features": [
+      { "en": "Residential Architecture", "tr": "Konut Mimarisi" },
+      { "en": "Commercial Projects", "tr": "Ticari Projeler" },
+      { "en": "Renovation & Restoration", "tr": "Renovasyon & Restorasyon" },
+      { "en": "Sustainable Design", "tr": "Sürdürülebilir Tasarım" },
+      { "en": "Project Management", "tr": "Proje Yönetimi" }
+    ]
+  },
+  {
+    "slug": "muhendislik-hizmetlerimiz",
+    "title": {
+      "en": "Engineering Services",
+      "tr": "Mühendislik Hizmetlerimiz"
+    },
+    "description": {
+      "en": "Your strong solution partner in Industrial and Infrastructure Engineering Structures. Whether residential or commercial, we prioritize durability and sustainability in our renovation projects. With quality material selection and meticulous craftsmanship, we eliminate the wear of time and build modern and functional living spaces.",
+      "tr": "Endüstriyel Sanayi ve Altyapı Mühendislik Yapılarında Güçlü Çözüm Ortağınız. İster konut ister ticari alan olsun, renovasyon projelerimizde dayanıklılık ve sürdürülebilirliği ön planda tutuyoruz. Kaliteli malzeme seçimi ve titiz işçilik ile zamanın yıpratıcı etkilerini ortadan kaldırıyor, modern ve işlevsel yaşam alanları inşa ediyoruz."
+    },
+    "icon": "HardHat",
+    "features": [
+      { "en": "Structural Engineering", "tr": "Yapı Mühendisliği" },
+      { "en": "Infrastructure Projects", "tr": "Altyapı Projeleri" },
+      { "en": "Industrial Buildings", "tr": "Endüstriyel Yapılar" },
+      { "en": "Technical Consulting", "tr": "Teknik Danışmanlık" },
+      { "en": "Site Supervision", "tr": "Saha Denetimi" }
+    ]
+  },
+  {
+    "slug": "mobilya-hizmetlerimiz",
+    "title": {
+      "en": "Furniture Services",
+      "tr": "Mobilya Hizmetlerimiz"
+    },
+    "description": {
+      "en": "We handle all your furniture decoration work, from design to manufacturing. We bring the furniture designs in your dreams to your real life. If you have custom designs, we collaborate and produce them together.",
+      "tr": "Tüm mobilya dekorasyon işlerinizi, tasarımlarını imalatını yapıyoruz. Hayallerinizde ki mobilya tasarımlarını çıkartıp, gerçek hayatınıza sunuyoruz. Kendinize özel tasarımlarınız var ise bunlar üzerinde ortak çalışma yapıp üretiyoruz."
+    },
+    "icon": "Armchair",
+    "features": [
+      { "en": "Custom Furniture Design", "tr": "Özel Mobilya Tasarımı" },
+      { "en": "Furniture Manufacturing", "tr": "Mobilya İmalatı" },
+      { "en": "Wood Decoration", "tr": "Ahşap Dekorasyon" },
+      { "en": "Special Designs", "tr": "Özel Dizayn" },
+      { "en": "Commercial Furniture", "tr": "Ticari Mobilya" }
+    ]
+  },
+  {
+    "slug": "ic-dis-dekorasyon-hizmetlerimiz",
+    "title": {
+      "en": "Interior & Exterior Decoration",
+      "tr": "İç ve Dış Dekorasyon Hizmetlerimiz"
+    },
+    "description": {
+      "en": "We create beautiful decoration solutions that add value to your living spaces. With functional and durable designs, we transform your spaces into functional living areas that meet modern world requirements while preserving their aesthetic values.",
+      "tr": "Yaşam alanlarınıza değer katan güzel dekorasyon çözümleri yaratıyoruz. Fonksiyonel ve dayanıklı tasarımlarla, mekanlarınızı estetik değerlerini koruyarak modern dünyanın gereksinimlerini karşılayan işlevsel yaşam alanlarına dönüştürüyoruz."
+    },
+    "icon": "Palette",
+    "features": [
+      { "en": "Interior Design", "tr": "İç Mekan Tasarımı" },
+      { "en": "Exterior Decoration", "tr": "Dış Cephe Dekorasyonu" },
+      { "en": "Material Selection", "tr": "Malzeme Seçimi" },
+      { "en": "Color Consulting", "tr": "Renk Danışmanlığı" },
+      { "en": "Space Planning", "tr": "Mekan Planlaması" }
+    ]
+  },
+  {
+    "slug": "peyzaj-cevre-duzenleme",
+    "title": {
+      "en": "Landscape & Environmental Design",
+      "tr": "Peyzaj ve Çevre Düzenleme Hizmetlerimiz"
+    },
+    "description": {
+      "en": "Your reliable solution partner in Landscape and Environmental Design and Implementation. Whether residential or commercial, we prioritize durability and sustainability in our projects. We create modern and functional outdoor spaces with quality material selection and meticulous workmanship.",
+      "tr": "Peyzaj ve Çevre Düzenlemede Tasarım ve Uygulamada Güvenilir Çözüm Ortağınız. İster konut ister ticari alan olsun, projelerimizde dayanıklılık ve sürdürülebilirliği ön planda tutuyoruz. Kaliteli malzeme seçimi ve titiz işçilik ile modern ve işlevsel dış mekanlar yaratıyoruz."
+    },
+    "icon": "TreePine",
+    "features": [
+      { "en": "Landscape Design", "tr": "Peyzaj Tasarımı" },
+      { "en": "Garden Design", "tr": "Bahçe Tasarımı" },
+      { "en": "Environmental Planning", "tr": "Çevre Düzenleme" },
+      { "en": "Irrigation Systems", "tr": "Sulama Sistemleri" },
+      { "en": "Outdoor Lighting", "tr": "Dış Mekan Aydınlatması" }
+    ]
+  }
+]

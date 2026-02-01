@@ -1,0 +1,119 @@
+[
+  {
+    "slug": "azure-tower",
+    "title": {
+      "en": "Azure Tower",
+      "tr": "Azure Kulesi"
+    },
+    "category": "Commercial",
+    "description": {
+      "en": "A 45-story mixed-use tower that redefines Istanbul's skyline. The project integrates sustainable design principles with cutting-edge architectural aesthetics, featuring a distinctive glass facade that reflects the city's dynamic energy.",
+      "tr": "İstanbul'un silüetini yeniden tanımlayan 45 katlı karma kullanımlı kule. Proje, sürdürülebilir tasarım ilkelerini son teknoloji mimari estetikle birleştirerek, şehrin dinamik enerjisini yansıtan ayırt edici bir cam cephesiyle öne çıkıyor."
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1486325212027-8081e485255e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1200",
+      "https://images.unsplash.com/photo-1487958449943-2429e8be8625?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1200",
+      "https://images.unsplash.com/photo-1464938050520-ef2571a1d520?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1200"
+    ],
+    "year": 2024,
+    "location": "Istanbul, Turkey",
+    "featured": true
+  },
+  {
+    "slug": "villa-serene",
+    "title": {
+      "en": "Villa Serene",
+      "tr": "Villa Serene"
+    },
+    "category": "Residential",
+    "description": {
+      "en": "A contemporary luxury villa that seamlessly blends with its coastal surroundings. The design emphasizes open living spaces, natural materials, and panoramic views of the Aegean Sea.",
+      "tr": "Kıyı çevresiyle kusursuz bir şekilde bütünleşen çağdaş bir lüks villa. Tasarım, açık yaşam alanlarını, doğal malzemeleri ve Ege Denizi'nin panoramik manzaralarını vurgular."
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1200",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1200",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1200"
+    ],
+    "year": 2023,
+    "location": "Bodrum, Turkey",
+    "featured": true
+  },
+  {
+    "slug": "eco-park-plaza",
+    "title": {
+      "en": "Eco Park Plaza",
+      "tr": "Eco Park Plaza"
+    },
+    "category": "Mixed Use",
+    "description": {
+      "en": "A LEED Gold certified development that combines commercial spaces, residential units, and extensive green areas. The project sets new standards for sustainable urban development.",
+      "tr": "Ticari alanları, konut birimlerini ve geniş yeşil alanları birleştiren LEED Gold sertifikalı bir geliştirme. Proje, sürdürülebilir şehirsel gelişim için yeni standartlar belirler."
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1200",
+      "https://images.unsplash.com/photo-1577495508326-19a1b3cf65b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1200",
+      "https://images.unsplash.com/photo-1460317442991-0ec209397118?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1200"
+    ],
+    "year": 2023,
+    "location": "Ankara, Turkey",
+    "featured": true
+  },
+  {
+    "slug": "skyline-residences",
+    "title": {
+      "en": "Skyline Residences",
+      "tr": "Skyline Rezidansları"
+    },
+    "category": "Residential",
+    "description": {
+      "en": "Premium residential towers offering panoramic city views and world-class amenities. Each unit is designed with attention to detail and luxury finishes.",
+      "tr": "Panoramik şehir manzarası ve dünya standartlarında olanaklar sunan premium konut kuleleri. Her birim, detaylara özen ve lüks dokunuşlarla tasarlanmıştır."
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1515263487990-61b07816b324?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1200",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1200"
+    ],
+    "year": 2022,
+    "location": "Izmir, Turkey",
+    "featured": false
+  },
+  {
+    "slug": "harbor-hotel",
+    "title": {
+      "en": "Harbor Boutique Hotel",
+      "tr": "Harbor Butik Otel"
+    },
+    "category": "Hospitality",
+    "description": {
+      "en": "A boutique luxury hotel that combines maritime heritage with contemporary design. The waterfront property features 80 suites with stunning harbor views.",
+      "tr": "Denizcilik mirasını çağdaş tasarımla birleştiren butik lüks otel. Sahildeki mülk, muhteşem liman manzaralı 80 süit içermektedir."
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1200",
+      "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1200"
+    ],
+    "year": 2022,
+    "location": "Antalya, Turkey",
+    "featured": false
+  },
+  {
+    "slug": "cultural-center",
+    "title": {
+      "en": "Cappadocia Cultural Center",
+      "tr": "Kapadokya Kültür Merkezi"
+    },
+    "category": "Cultural",
+    "description": {
+      "en": "A cultural complex that pays homage to the region's unique geological formations. The building houses exhibition spaces, performance halls, and educational facilities.",
+      "tr": "Bölgenin eşsiz jeolojik oluşumlarına saygı duruşunda bulunan bir kültür kompleksi. Bina, sergi alanları, gösteri salonları ve eğitim tesisleri barındırır."
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1478391679764-b2d8b3cd1e94?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1200",
+      "https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1200"
+    ],
+    "year": 2021,
+    "location": "Cappadocia, Turkey",
+    "featured": false
+  }
+]

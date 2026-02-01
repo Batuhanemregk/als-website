@@ -1,0 +1,187 @@
+{
+  "metadata": {
+    "title": "ALS Group | Architecture, Engineering, Construction & Furniture",
+    "description": "We provide quality services by building aesthetic, functional and durable structures that add value to our customers' living spaces."
+  },
+  "nav": {
+    "home": "Home",
+    "corporate": "Corporate",
+    "about": "About Us",
+    "team": "Our Team",
+    "references": "References",
+    "certificates": "Certificates & Documents",
+    "gallery": "Photo Gallery",
+    "services": "Services",
+    "projects": "Projects",
+    "ongoingProjects": "Ongoing",
+    "completedProjects": "Completed",
+    "plannedProjects": "In Planning",
+    "blog": "Blog",
+    "contact": "Contact"
+  },
+  "home": {
+    "hero": {
+      "title1": "Your Strong Solution",
+      "title2": "Partner in Industrial",
+      "title3": "Infrastructure Engineering",
+      "subtitle": "We blend our 30+ years of heritage with technology, serving as a symbol of trust and quality in the construction and design sectors.",
+      "viewProjects": "Our Projects",
+      "contactUs": "Contact Us"
+    },
+    "intro": {
+      "tagline": "ALS Group",
+      "title": "Luxury and Innovative Solutions",
+      "description": "We provide quality services by building aesthetic, functional and durable structures that add value to our customers' living spaces. We are working to become a global brand that blends our 30+ year heritage with technology, becoming a symbol of trust and quality in the construction and design sectors.",
+      "stats": {
+        "years": "30+",
+        "yearsLabel": "Years Experience",
+        "projects": "500+",
+        "projectsLabel": "Completed Projects",
+        "clients": "200+",
+        "clientsLabel": "Happy Clients"
+      }
+    },
+    "services": {
+      "title": "Our Services",
+      "subtitle": "Comprehensive solutions tailored to your needs",
+      "viewAll": "View All Services"
+    },
+    "process": {
+      "title": "How Our Process Works",
+      "subtitle": "Our systematic approach to bringing your vision to life",
+      "steps": {
+        "consultation": {
+          "title": "Concept Design",
+          "description": "We conduct a detailed analysis to understand your vision, requirements and expectations."
+        },
+        "design": {
+          "title": "Planning & Selection",
+          "description": "Our team prepares detailed plans, material selections, and technical drawings for your approval."
+        },
+        "development": {
+          "title": "Implementation & Delivery",
+          "description": "Your project is completed to the highest quality standards and delivered to you."
+        }
+      }
+    },
+    "projects": {
+      "title": "Visionary Projects",
+      "subtitle": "Discover our completed and ongoing projects",
+      "viewAll": "View All Projects"
+    },
+    "references": {
+      "title": "Our References",
+      "subtitle": "Valued institutions and customers who work with us"
+    },
+    "certificates": {
+      "title": "Certificates & Documents",
+      "subtitle": "Documents of our quality and reliability"
+    },
+    "blog": {
+      "title": "Latest News",
+      "subtitle": "Industry developments and news from our projects",
+      "readMore": "Read More",
+      "viewAll": "View All Posts"
+    },
+    "cta": {
+      "title": "Let's Bring Your Project to Life",
+      "subtitle": "Contact us for your architecture, engineering, furniture or decoration projects.",
+      "button": "Contact Us"
+    }
+  },
+  "corporate": {
+    "about": {
+      "title": "About Us",
+      "subtitle": "Leading company in the sector with 30+ years of experience"
+    },
+    "team": {
+      "title": "Our Team",
+      "subtitle": "The professional team behind our projects"
+    },
+    "references": {
+      "title": "Our References",
+      "subtitle": "Trusted partners and satisfied customers"
+    },
+    "certificates": {
+      "title": "Certificates & Documents",
+      "subtitle": "Documents of our quality and reliability"
+    },
+    "gallery": {
+      "title": "Photo Gallery",
+      "subtitle": "Images from our projects"
+    }
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Comprehensive solutions for every need",
+    "allCategories": "All",
+    "learnMore": "Learn More"
+  },
+  "projects": {
+    "title": "Our Projects",
+    "subtitle": "Discover our completed and ongoing projects",
+    "allCategories": "All",
+    "viewProject": "View Project",
+    "ongoing": "Ongoing",
+    "completed": "Completed",
+    "planned": "In Planning",
+    "details": {
+      "year": "Year",
+      "location": "Location",
+      "category": "Category",
+      "description": "Description",
+      "gallery": "Project Gallery"
+    }
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Industry developments and news from our projects",
+    "readMore": "Read More",
+    "backToBlog": "Back to Blog",
+    "publishedOn": "Published on",
+    "by": "by"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Let's discuss your next project",
+    "form": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "subject": "Subject",
+      "message": "Message",
+      "submit": "Send Message",
+      "sending": "Sending...",
+      "success": "Thank you! Your message has been sent successfully.",
+      "error": "An error occurred. Please try again later.",
+      "validation": {
+        "nameRequired": "Name is required",
+        "emailRequired": "Email is required",
+        "emailInvalid": "Please enter a valid email",
+        "messageRequired": "Message is required",
+        "messageTooShort": "Message must be at least 10 characters"
+      }
+    },
+    "info": {
+      "address": "Address",
+      "phone": "Phone",
+      "email": "Email",
+      "hours": "Working Hours"
+    }
+  },
+  "footer": {
+    "tagline": "Your Strong Solution Partner",
+    "quickLinks": "Quick Links",
+    "services": "Services",
+    "connect": "Connect",
+    "copyright": "© {year} ALS Group. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "notFound": "Page not found",
+    "backHome": "Back to Home"
+  }
+}

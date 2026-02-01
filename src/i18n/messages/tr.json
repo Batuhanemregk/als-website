@@ -1,0 +1,187 @@
+{
+  "metadata": {
+    "title": "ALS Group | Mimarlık, Mühendislik, İnşaat & Mobilya",
+    "description": "Müşterilerimizin yaşam alanlarına değer katan; estetik, fonksiyonel ve sağlam yapılar inşa ederek nitelikli hizmet sunuyoruz."
+  },
+  "nav": {
+    "home": "Ana Sayfa",
+    "corporate": "Kurumsal",
+    "about": "Hakkımızda",
+    "team": "Uzman Ekibimiz",
+    "references": "Referanslarımız",
+    "certificates": "Sertifikalar & Belgeler",
+    "gallery": "Fotoğraf Galerisi",
+    "services": "Faaliyetlerimiz",
+    "projects": "Projeler",
+    "ongoingProjects": "Devam Edenler",
+    "completedProjects": "Tamamlananlar",
+    "plannedProjects": "Plan Aşamasında",
+    "blog": "Blog",
+    "contact": "İletişim"
+  },
+  "home": {
+    "hero": {
+      "title1": "Endüstriyel Sanayi ve",
+      "title2": "Altyapı Mühendislik Yapılarında",
+      "title3": "Güçlü Çözüm Ortağınız",
+      "subtitle": "30+ yıllık tecrübemizi teknolojiyle harmanlayıp, inşaat ve tasarım sektörlerinde güven ve kalitenin simgesi olarak hizmet veriyoruz.",
+      "viewProjects": "Projelerimiz",
+      "contactUs": "Bize Ulaşın"
+    },
+    "intro": {
+      "tagline": "ALS Group",
+      "title": "Lüks ve Yenilikçi Çözümler",
+      "description": "Müşterilerimizin yaşam alanlarına değer katan; estetik, fonksiyonel ve sağlam yapılar inşa ederek nitelikli hizmet sunuyoruz. 30+ yıllık mirasımızı teknolojiyle harmanlayıp, inşaat ve tasarım sektörlerinde güven ve kalitenin simgesi bir dünya markası olmak için çalışıyoruz.",
+      "stats": {
+        "years": "30+",
+        "yearsLabel": "Yıllık Deneyim",
+        "projects": "500+",
+        "projectsLabel": "Tamamlanan Proje",
+        "clients": "200+",
+        "clientsLabel": "Mutlu Müşteri"
+      }
+    },
+    "services": {
+      "title": "Faaliyetlerimiz",
+      "subtitle": "İhtiyaçlarınıza özel kapsamlı çözümler sunuyoruz",
+      "viewAll": "Tüm Hizmetleri Gör"
+    },
+    "process": {
+      "title": "İş Sürecimiz Nasıl İşler?",
+      "subtitle": "Vizyonunuzu hayata geçirmek için sistematik yaklaşımımız",
+      "steps": {
+        "consultation": {
+          "title": "Konsept Tasarımı",
+          "description": "Vizyonunuzu, gereksinimlerinizi ve beklentilerinizi anlamak için detaylı bir analiz yapıyoruz."
+        },
+        "design": {
+          "title": "Planlama ve Seçim",
+          "description": "Ekibimiz onayınız için detaylı planlar, malzeme seçimleri ve teknik çizimler hazırlıyor."
+        },
+        "development": {
+          "title": "Uygulama ve Teslim",
+          "description": "Projeniz en yüksek kalite standartlarında tamamlanarak size teslim edilir."
+        }
+      }
+    },
+    "projects": {
+      "title": "Vizyoner Projelerimiz",
+      "subtitle": "Tamamladığımız ve devam eden projelerimizi keşfedin",
+      "viewAll": "Tüm Projeleri Gör"
+    },
+    "references": {
+      "title": "Referanslarımız",
+      "subtitle": "Bizimle çalışan değerli kurumlar ve müşteriler"
+    },
+    "certificates": {
+      "title": "Sertifikalar & Belgeler",
+      "subtitle": "Kalite ve güvenilirliğimizin belgeleri"
+    },
+    "blog": {
+      "title": "Son Haberler",
+      "subtitle": "Sektördeki gelişmeler ve projelerimizden haberler",
+      "readMore": "Devamını Oku",
+      "viewAll": "Tüm Yazıları Gör"
+    },
+    "cta": {
+      "title": "Projenizi Birlikte Hayata Geçirelim",
+      "subtitle": "Mimarlık, mühendislik, mobilya veya dekorasyon projeleriniz için bizimle iletişime geçin.",
+      "button": "Bize Ulaşın"
+    }
+  },
+  "corporate": {
+    "about": {
+      "title": "Hakkımızda",
+      "subtitle": "30+ yıllık tecrübe ile sektörün lider kuruluşu"
+    },
+    "team": {
+      "title": "Uzman Ekibimiz",
+      "subtitle": "Projelerimizin arkasındaki profesyonel kadro"
+    },
+    "references": {
+      "title": "Referanslarımız",
+      "subtitle": "Güvenilir ortaklar ve memnun müşteriler"
+    },
+    "certificates": {
+      "title": "Sertifikalar & Belgeler",
+      "subtitle": "Kalitemizin ve güvenilirliğimizin belgeleri"
+    },
+    "gallery": {
+      "title": "Fotoğraf Galerisi",
+      "subtitle": "Projelerimizden görüntüler"
+    }
+  },
+  "services": {
+    "title": "Faaliyetlerimiz",
+    "subtitle": "Her ihtiyaç için kapsamlı çözümler sunuyoruz",
+    "allCategories": "Tümü",
+    "learnMore": "Detaylı Bilgi"
+  },
+  "projects": {
+    "title": "Projelerimiz",
+    "subtitle": "Tamamladığımız ve devam eden projelerimizi keşfedin",
+    "allCategories": "Tümü",
+    "viewProject": "Projeyi İncele",
+    "ongoing": "Devam Edenler",
+    "completed": "Tamamlananlar",
+    "planned": "Plan Aşamasında",
+    "details": {
+      "year": "Yıl",
+      "location": "Konum",
+      "category": "Kategori",
+      "description": "Açıklama",
+      "gallery": "Proje Galerisi"
+    }
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Sektördeki gelişmeler ve projelerimizden haberler",
+    "readMore": "Devamını Oku",
+    "backToBlog": "Blog'a Dön",
+    "publishedOn": "Yayınlanma tarihi",
+    "by": "yazan"
+  },
+  "contact": {
+    "title": "İletişim",
+    "subtitle": "Bir sonraki projenizi konuşalım",
+    "form": {
+      "name": "Ad Soyad",
+      "email": "E-posta Adresi",
+      "phone": "Telefon Numarası",
+      "subject": "Konu",
+      "message": "Mesaj",
+      "submit": "Mesaj Gönder",
+      "sending": "Gönderiliyor...",
+      "success": "Teşekkürler! Mesajınız başarıyla gönderildi.",
+      "error": "Bir hata oluştu. Lütfen daha sonra tekrar deneyin.",
+      "validation": {
+        "nameRequired": "İsim gereklidir",
+        "emailRequired": "E-posta gereklidir",
+        "emailInvalid": "Geçerli bir e-posta girin",
+        "messageRequired": "Mesaj gereklidir",
+        "messageTooShort": "Mesaj en az 10 karakter olmalıdır"
+      }
+    },
+    "info": {
+      "address": "Adres",
+      "phone": "Telefon",
+      "email": "E-posta",
+      "hours": "Çalışma Saatleri"
+    }
+  },
+  "footer": {
+    "tagline": "Güçlü Çözüm Ortağınız",
+    "quickLinks": "Hızlı Bağlantılar",
+    "services": "Faaliyetlerimiz",
+    "connect": "Bize Ulaşın",
+    "copyright": "© {year} ALS Group. Tüm hakları saklıdır.",
+    "privacy": "Gizlilik Politikası",
+    "terms": "Kullanım Koşulları"
+  },
+  "common": {
+    "loading": "Yükleniyor...",
+    "error": "Bir hata oluştu",
+    "notFound": "Sayfa bulunamadı",
+    "backHome": "Ana Sayfaya Dön"
+  }
+}
